@@ -1,3 +1,3 @@
 # Volume Analysis Dashboard
 
-![Portfolio Dashboard](dashboard.png)
+![Portfolio Dashboard](Dashboard.png)
